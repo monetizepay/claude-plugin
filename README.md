@@ -6,7 +6,7 @@ One install connects Claude Code to the Monetize.Pay MCP server and adds two ski
 carry the same connection check and integration prompts as the sandbox console.
 
 ```bash
-export ZEROPOINT_TEST_API_KEY=zp_test_...        # from your ZeroPoint operator; never paste it in chat
+export ZEROPOINT_TEST_API_KEY=zp_test_...        # from your Monetize.Pay operator; never paste it in chat
 claude plugin marketplace add monetizepay/claude-plugin
 claude plugin install monetize-pay@monetizepay
 ```
@@ -26,4 +26,4 @@ Then, in a session:
 The server's own prompts also appear as `/mcp__plugin_monetize-pay_zeropoint__getting_started`,
 `..._integrate_card_present` and `..._integrate_keyed`.
 
-Questions and issues: ask your ZeroPoint contact.
+Questions and issues: ask your Monetize.Pay contact.

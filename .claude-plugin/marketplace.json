@@ -1,8 +1,8 @@
 {
   "name": "monetizepay",
-  "description": "Monetize.Pay, by ZeroPoint: payments for coding agents.",
+  "description": "Monetize.Pay: payments for coding agents.",
   "owner": {
-    "name": "ZeroPoint",
+    "name": "Monetize.Pay",
     "url": "https://github.com/monetizepay/claude-plugin"
   },
   "plugins": [

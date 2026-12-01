@@ -1,6 +1,6 @@
 ---
 name: build-payments
-description: Add ZeroPoint Payments to the user's existing app with a supported workflow, starting read-only and ending with sandbox evidence. Use when the user asks to add payments, checkout, terminals or refunds with ZeroPoint.
+description: Add Monetize.Pay to the user's existing app with a supported workflow, starting read-only and ending with sandbox evidence. Use when the user asks to add payments, checkout, terminals or refunds with Monetize.Pay.
 argument-hint: [terminal|keyed|explore]
 disable-model-invocation: true
 ---
@@ -12,11 +12,11 @@ connection yet.
 
 ## Workflow `terminal`: Take payments on a terminal
 
-Help me add ZeroPoint payments to my existing app. The workflow I selected is Take payments on a terminal.
+Help me add Monetize.Pay payments to my existing app. The workflow I selected is Take payments on a terminal.
 
 Start read-only. Inspect my app's framework, existing checkout screens, order model and styling. Reuse its conventions. Explain the plan in plain language and ask only for business choices you cannot infer from the project.
 
-Search first, then write. Before writing any payment plumbing, check ZeroPoint's reviewed component library (list_snippets, then get_snippet) and the guides. Install what already exists and works, unchanged; write only the parts that are genuinely new to my app.
+Search first, then write. Before writing any payment plumbing, check Monetize.Pay's reviewed component library (list_snippets, then get_snippet) and the guides. Install what already exists and works, unchanged; write only the parts that are genuinely new to my app.
 
 Using the zeropoint MCP connection, discover available tools, read get_doc("getting-started"), get_doc("api-conventions") and get_doc("integration-snippets"), then call integration_checklist and get_openapi. Confirm my platform and livemode is false. If access fails, stop and give me one clear next step. My console sign-in is separate from my agent's API access.
 
@@ -30,11 +30,11 @@ Finish with evidence in three parts: reused (each library file installed unchang
 
 ## Workflow `keyed`: Take card payments online
 
-Help me add ZeroPoint payments to my existing app. The workflow I selected is Take card payments online.
+Help me add Monetize.Pay payments to my existing app. The workflow I selected is Take card payments online.
 
 Start read-only. Inspect my app's framework, existing checkout screens, order model and styling. Reuse its conventions. Explain the plan in plain language and ask only for business choices you cannot infer from the project.
 
-Search first, then write. Before writing any payment plumbing, check ZeroPoint's reviewed component library (list_snippets, then get_snippet) and the guides. Install what already exists and works, unchanged; write only the parts that are genuinely new to my app.
+Search first, then write. Before writing any payment plumbing, check Monetize.Pay's reviewed component library (list_snippets, then get_snippet) and the guides. Install what already exists and works, unchanged; write only the parts that are genuinely new to my app.
 
 Using the zeropoint MCP connection, discover available tools, read get_doc("getting-started"), get_doc("api-conventions") and get_doc("integration-snippets"), then call integration_checklist and get_openapi. Confirm my platform and livemode is false. If access fails, stop and give me one clear next step. My console sign-in is separate from my agent's API access.
 
@@ -48,11 +48,11 @@ Finish with evidence in three parts: reused (each library file installed unchang
 
 ## Workflow `explore`: Help me choose
 
-Help me add ZeroPoint payments to my existing app. The workflow I selected is Help me choose.
+Help me add Monetize.Pay payments to my existing app. The workflow I selected is Help me choose.
 
 Start read-only. Inspect my app's framework, existing checkout screens, order model and styling. Reuse its conventions. Explain the plan in plain language and ask only for business choices you cannot infer from the project.
 
-Search first, then write. Before writing any payment plumbing, check ZeroPoint's reviewed component library (list_snippets, then get_snippet) and the guides. Install what already exists and works, unchanged; write only the parts that are genuinely new to my app.
+Search first, then write. Before writing any payment plumbing, check Monetize.Pay's reviewed component library (list_snippets, then get_snippet) and the guides. Install what already exists and works, unchanged; write only the parts that are genuinely new to my app.
 
 Using the zeropoint MCP connection, discover available tools, read get_doc("getting-started"), get_doc("api-conventions") and get_doc("integration-snippets"), then call integration_checklist and get_openapi. Confirm my platform and livemode is false. If access fails, stop and give me one clear next step. My console sign-in is separate from my agent's API access.
 

@@ -1,6 +1,6 @@
 # Monetize.Pay plugin for Claude Code
 
-This repository is the Claude Code marketplace for Monetize.Pay, by ZeroPoint; it is generated, so open changes as issues rather than pull requests.
+This repository is the Claude Code marketplace for Monetize.Pay; it is generated, so open changes as issues rather than pull requests.
 
 One install connects Claude Code to the Monetize.Pay MCP server and adds two skills that
 carry the same connection check and integration prompts as the sandbox console.

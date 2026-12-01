@@ -7,7 +7,7 @@ disable-model-invocation: true
 
 The workflow is `$ARGUMENTS`. Choices: `terminal` (Take payments on a terminal), `keyed` (Take card payments online), `explore` (Help me choose). If no workflow was given, ask the
 user which one fits before doing anything else, then follow only that workflow's section
-below. Run `/zeropoint-payments:connect` first if this session has not confirmed the
+below. Run `/monetize-pay:connect` first if this session has not confirmed the
 connection yet.
 
 ## Workflow `terminal`: Take payments on a terminal

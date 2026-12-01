@@ -1,0 +1,8 @@
+{
+  "name": "monetize-pay",
+  "description": "Monetize.Pay for Claude Code: the MCP server plus /monetize-pay:connect and /monetize-pay:build-payments.",
+  "version": "0.7.0",
+  "author": { "name": "ZeroPoint", "url": "https://github.com/monetizepay/claude-plugin" },
+  "homepage": "https://github.com/monetizepay/claude-plugin",
+  "keywords": ["payments", "mcp", "monetize-pay"]
+}

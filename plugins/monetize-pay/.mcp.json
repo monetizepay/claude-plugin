@@ -2,9 +2,9 @@
   "mcpServers": {
     "zeropoint": {
       "type": "http",
-      "url": "${ZEROPOINT_MCP_URL:-https://api.monetize.pay/mcp}",
+      "url": "${MONETIZEPAY_MCP_URL:-https://api.monetize.pay/mcp}",
       "headers": {
-        "Authorization": "Bearer ${ZEROPOINT_TEST_API_KEY}"
+        "Authorization": "Bearer ${MONETIZEPAY_TEST_API_KEY}"
       }
     }
   }

@@ -4,12 +4,12 @@ One install connects Claude Code to the Monetize.Pay MCP server and adds two ski
 carry the same connection check and integration prompts as the sandbox console.
 
 ```bash
-export ZEROPOINT_TEST_API_KEY=zp_test_...        # from your Monetize.Pay operator; never paste it in chat
+export MONETIZEPAY_TEST_API_KEY=zp_test_...        # from your Monetize.Pay operator; never paste it in chat
 claude plugin marketplace add monetizepay/claude-plugin
 claude plugin install monetize-pay@monetizepay
 ```
 
-Set `ZEROPOINT_MCP_URL` to another server's `/mcp` address to use a different deployment; it
+Set `MONETIZEPAY_MCP_URL` to another server's `/mcp` address to use a different deployment; it
 defaults to the hosted sandbox. Restart Claude Code after changing either variable.
 
 Then, in a session:

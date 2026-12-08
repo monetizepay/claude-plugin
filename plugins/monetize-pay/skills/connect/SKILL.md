@@ -4,7 +4,7 @@ description: Check the Monetize.Pay MCP connection read-only. Use when the user 
 disable-model-invocation: true
 ---
 
-Run this connection check against the `zeropoint` MCP server this plugin configures. The
+Run this connection check against the `monetizepay` MCP server this plugin configures. The
 server needs `MONETIZEPAY_TEST_API_KEY` set in the environment that launched Claude Code; if the
 tools are missing or answer an authentication error, say so and stop.
 

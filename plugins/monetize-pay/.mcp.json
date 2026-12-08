@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "zeropoint": {
+    "monetizepay": {
       "type": "http",
       "url": "${MONETIZEPAY_MCP_URL:-https://api.monetize.pay/mcp}",
       "headers": {

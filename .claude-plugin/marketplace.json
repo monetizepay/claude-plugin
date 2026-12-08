@@ -10,7 +10,7 @@
       "name": "monetize-pay",
       "source": "./plugins/monetize-pay",
       "description": "Connect Claude Code to Monetize.Pay over MCP and add sandbox payments to your app with guided, read-only-first skills.",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "category": "payments",
       "keywords": [
         "payments",

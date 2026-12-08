@@ -21,7 +21,7 @@ Then, in a session:
   to your routes and models, and proposes a plan you approve before any
   code changes or sandbox payments.
 
-The server's own prompts also appear as `/mcp__plugin_monetize-pay_zeropoint__getting_started`,
+The server's own prompts also appear as `/mcp__plugin_monetize-pay_monetizepay__getting_started`,
 `..._integrate_card_present` and `..._integrate_keyed`.
 
 Questions and issues: ask your Monetize.Pay contact.

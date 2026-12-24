@@ -4,13 +4,15 @@ One install connects Claude Code to the Monetize.Pay MCP server and adds two ski
 carry the same connection check and integration prompts as the sandbox console.
 
 ```bash
-export MONETIZEPAY_TEST_API_KEY=zp_test_...        # from your Monetize.Pay operator; never paste it in chat
+export MONETIZEPAY_TEST_API_KEY=zp_test_...        # free: sign up at https://monetize.pay; never paste it in chat
 claude plugin marketplace add monetizepay/claude-plugin
 claude plugin install monetize-pay@monetizepay
 ```
 
 Set `MONETIZEPAY_MCP_URL` to another server's `/mcp` address to use a different deployment; it
 defaults to the hosted sandbox. Restart Claude Code after changing either variable.
+
+In Windows PowerShell, run `setx MONETIZEPAY_TEST_API_KEY zp_test_...` instead of `export`, then open a new window.
 
 Then, in a session:
 
@@ -24,4 +26,4 @@ Then, in a session:
 The server's own prompts also appear as `/mcp__plugin_monetize-pay_monetizepay__getting_started`,
 `..._integrate_card_present` and `..._integrate_keyed`.
 
-Questions and issues: ask your Monetize.Pay contact.
+Questions and issues: write to support@monetize.pay.
